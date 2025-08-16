@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Camera</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 20px; }
+        img { border: 3px solid #333; border-radius: 10px; }
+    </style>
+</head>
+<body>
+    <h1>🎥 Live Camera Detection</h1>
+    <h2>Looking for: {{ name }}</h2>
+    <img src="{{ url_for('video_feed') }}" width="720">
+</body>
+</html>
